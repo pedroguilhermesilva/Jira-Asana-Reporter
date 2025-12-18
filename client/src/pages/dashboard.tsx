@@ -200,7 +200,7 @@ export default function Dashboard({ user, reports }: DashboardProps) {
                       </p>
                     </div>
                   </div>
-                  <Badge variant="outline" size="sm">
+                  <Badge variant="outline">
                     {report.ticketCount} tickets
                   </Badge>
                 </div>

@@ -348,7 +348,7 @@ export default function Generate({ user }: GenerateProps) {
                         />
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center gap-2 flex-wrap">
-                            <Badge variant="outline" size="sm" className="font-mono">
+                            <Badge variant="outline" className="font-mono">
                               {ticket.key}
                             </Badge>
                             <span className="font-medium text-sm truncate">{ticket.summary}</span>
@@ -361,7 +361,7 @@ export default function Generate({ user }: GenerateProps) {
                             <span className="font-mono">{new Date(ticket.updated).toLocaleDateString()}</span>
                           </div>
                         </div>
-                        <Badge variant="secondary" size="sm">
+                        <Badge variant="secondary">
                           {ticket.type}
                         </Badge>
                       </div>
@@ -395,7 +395,7 @@ export default function Generate({ user }: GenerateProps) {
                             <span className="font-mono">{new Date(task.modified_at).toLocaleDateString()}</span>
                           </div>
                         </div>
-                        <Badge variant={task.completed ? "default" : "secondary"} size="sm">
+                        <Badge variant={task.completed ? "default" : "secondary"}>
                           {task.completed ? "Done" : "In Progress"}
                         </Badge>
                       </div>

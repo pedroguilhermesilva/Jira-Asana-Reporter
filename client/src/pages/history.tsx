@@ -51,7 +51,7 @@ export default function History({ reports }: HistoryProps) {
                 <h2 className="text-sm font-medium text-muted-foreground uppercase tracking-wide">
                   {format(new Date(date), "MMMM dd, yyyy")}
                 </h2>
-                <Badge variant="secondary" size="sm">
+                <Badge variant="secondary">
                   {groupedReports[date].length} {groupedReports[date].length === 1 ? "report" : "reports"}
                 </Badge>
               </div>
@@ -86,7 +86,7 @@ export default function History({ reports }: HistoryProps) {
                         <Badge variant="outline">
                           {report.ticketCount} {report.ticketCount === 1 ? "ticket" : "tickets"}
                         </Badge>
-                        <Badge variant="secondary" size="sm">
+                        <Badge variant="secondary">
                           {report.platform === "jira" ? "Jira" : "Asana"}
                         </Badge>
                       </div>
